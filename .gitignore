@@ -11,3 +11,6 @@ wheels/
 
 # other
 .python-version
+test_rabbit.py
+main.py
+.vscode/
